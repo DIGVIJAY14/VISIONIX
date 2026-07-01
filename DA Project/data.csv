@@ -1,0 +1,61 @@
+OrderID,OrderDate,DeliveryDate,PaymentMethod,PaymentType,Rating,Country,State,Price,Quantity,ProductCategory,OrderStatus
+LK0001,2026-01-29,2026-01-31,Credit Card,Prepaid,5,India,Karnataka,2627,2,Blue Light Glasses,Returned
+LK0002,2026-01-09,2026-01-11,Wallet,Prepaid,5,India,Rajasthan,2704,2,Reading Glasses,Returned
+LK0003,2026-02-26,2026-03-07,Credit Card,COD,3,India,Gujarat,852,3,Sunglasses,Delivered
+LK0004,2026-02-25,2026-03-04,UPI,COD,3,India,Rajasthan,3911,1,Premium Frames,Delivered
+LK0005,2026-01-12,2026-01-21,UPI,COD,5,India,Gujarat,3899,1,Sunglasses,Delivered
+LK0006,2026-01-18,2026-01-20,Credit Card,Prepaid,4,India,Maharashtra,1452,3,Sunglasses,Returned
+LK0007,2026-04-04,2026-04-08,Debit Card,Prepaid,5,India,Karnataka,2515,3,Reading Glasses,Delivered
+LK0008,2026-02-11,2026-02-20,Credit Card,COD,1,India,Delhi,5361,3,Reading Glasses,Delivered
+LK0009,2026-03-22,2026-03-30,Wallet,COD,2,India,Karnataka,2527,1,Contact Lenses,Returned
+LK0010,2026-04-28,2026-05-02,Wallet,COD,5,India,Karnataka,2819,2,Contact Lenses,Returned
+LK0011,2026-04-03,2026-04-08,UPI,Prepaid,1,India,Maharashtra,4841,5,Reading Glasses,Delivered
+LK0012,2026-04-19,2026-04-22,Net Banking,COD,5,India,Delhi,5680,4,Blue Light Glasses,Delivered
+LK0013,2026-05-18,2026-05-24,Net Banking,Prepaid,4,India,Karnataka,3203,1,Blue Light Glasses,Delivered
+LK0014,2026-05-09,2026-05-13,Debit Card,Prepaid,2,India,Gujarat,5921,1,Sunglasses,Delivered
+LK0015,2026-05-19,2026-05-29,Net Banking,Prepaid,1,India,Rajasthan,3454,5,Sunglasses,Delivered
+LK0016,2026-03-03,2026-03-05,UPI,COD,1,India,Maharashtra,1444,5,Premium Frames,Delivered
+LK0017,2026-02-02,2026-02-11,Wallet,COD,2,India,Gujarat,2970,2,Premium Frames,Delivered
+LK0018,2026-03-21,2026-03-29,Net Banking,Prepaid,2,India,Karnataka,5038,4,Reading Glasses,Delivered
+LK0019,2026-03-28,2026-03-30,Wallet,Prepaid,1,India,Gujarat,2684,5,Blue Light Glasses,Delivered
+LK0020,2026-02-28,2026-03-03,Wallet,Prepaid,3,India,Rajasthan,1379,3,Contact Lenses,Delivered
+LK0021,2026-05-19,2026-05-23,Credit Card,COD,4,India,Gujarat,4671,5,Reading Glasses,Delivered
+LK0022,2026-01-25,2026-02-02,Net Banking,Prepaid,1,India,Karnataka,4166,4,Blue Light Glasses,Returned
+LK0023,2026-03-28,2026-03-31,Wallet,COD,2,India,Maharashtra,2357,2,Contact Lenses,Delivered
+LK0024,2026-03-13,2026-03-22,Wallet,Prepaid,1,India,Maharashtra,4429,1,Premium Frames,Delivered
+LK0025,2026-01-24,2026-01-29,Net Banking,Prepaid,4,India,Maharashtra,4777,4,Blue Light Glasses,Delivered
+LK0026,2026-04-08,2026-04-10,Debit Card,COD,5,India,Delhi,4526,3,Contact Lenses,Delivered
+LK0027,2026-02-18,2026-02-24,Wallet,Prepaid,3,India,Maharashtra,5543,1,Blue Light Glasses,Delivered
+LK0028,2026-05-30,2026-06-08,UPI,Prepaid,2,India,Gujarat,2088,5,Blue Light Glasses,Delivered
+LK0029,2026-03-02,2026-03-10,Wallet,Prepaid,5,India,Rajasthan,2815,5,Blue Light Glasses,Returned
+LK0030,2026-05-30,2026-06-09,Debit Card,Prepaid,3,India,Karnataka,2472,3,Contact Lenses,Delivered
+LK0031,2026-03-18,2026-03-27,Net Banking,Prepaid,1,India,Karnataka,875,1,Premium Frames,Delivered
+LK0032,2026-05-10,2026-05-16,Credit Card,COD,3,India,Maharashtra,1362,3,Reading Glasses,Returned
+LK0033,2026-05-20,2026-05-26,Wallet,COD,1,India,Gujarat,863,5,Reading Glasses,Delivered
+LK0034,2026-01-30,2026-02-02,Debit Card,Prepaid,3,India,Gujarat,3030,2,Reading Glasses,Delivered
+LK0035,2026-05-10,2026-05-19,Net Banking,COD,1,India,Karnataka,1555,1,Blue Light Glasses,Delivered
+LK0036,2026-02-03,2026-02-09,Net Banking,Prepaid,1,India,Maharashtra,5318,4,Blue Light Glasses,Delivered
+LK0037,2026-05-20,2026-05-22,Credit Card,COD,2,India,Karnataka,5325,5,Blue Light Glasses,Delivered
+LK0038,2026-04-04,2026-04-06,UPI,COD,5,India,Karnataka,2843,2,Contact Lenses,Delivered
+LK0039,2026-03-02,2026-03-06,Credit Card,COD,4,India,Maharashtra,1002,4,Reading Glasses,Delivered
+LK0040,2026-02-10,2026-02-13,Credit Card,Prepaid,4,India,Delhi,4654,1,Sunglasses,Delivered
+LK0041,2026-02-28,2026-03-05,Debit Card,COD,1,India,Rajasthan,4063,2,Sunglasses,Delivered
+LK0042,2026-05-11,2026-05-19,UPI,COD,2,India,Gujarat,1025,3,Premium Frames,Delivered
+LK0043,2026-01-10,2026-01-13,Debit Card,COD,5,India,Gujarat,3630,4,Premium Frames,Delivered
+LK0044,2026-04-09,2026-04-14,UPI,Prepaid,3,India,Karnataka,4371,1,Contact Lenses,Delivered
+LK0045,2026-03-26,2026-04-02,Debit Card,COD,3,India,Rajasthan,4953,3,Contact Lenses,Delivered
+LK0046,2026-05-22,2026-05-26,Credit Card,COD,4,India,Maharashtra,3904,4,Premium Frames,Delivered
+LK0047,2026-03-19,2026-03-25,Wallet,COD,4,India,Maharashtra,5550,4,Contact Lenses,Returned
+LK0048,2026-02-24,2026-03-06,Debit Card,COD,1,India,Delhi,1493,2,Reading Glasses,Delivered
+LK0049,2026-02-27,2026-03-04,Credit Card,COD,5,India,Maharashtra,1177,1,Blue Light Glasses,Returned
+LK0050,2026-04-17,2026-04-22,Credit Card,Prepaid,1,India,Delhi,4072,4,Blue Light Glasses,Returned
+LK0051,2026-02-26,2026-03-02,Wallet,Prepaid,1,India,Gujarat,1210,4,Contact Lenses,Delivered
+LK0052,2026-04-29,2026-05-09,Net Banking,COD,5,India,Gujarat,3398,5,Contact Lenses,Delivered
+LK0053,2026-05-02,2026-05-11,Wallet,COD,2,India,Karnataka,3070,2,Sunglasses,Returned
+LK0054,2026-01-20,2026-01-26,Debit Card,Prepaid,2,India,Maharashtra,3550,3,Reading Glasses,Delivered
+LK0055,2026-04-09,2026-04-13,Net Banking,COD,5,India,Maharashtra,4197,1,Contact Lenses,Returned
+LK0056,2026-01-16,2026-01-21,UPI,COD,4,India,Delhi,5583,4,Blue Light Glasses,Delivered
+LK0057,2026-03-18,2026-03-26,Wallet,Prepaid,4,India,Delhi,5272,5,Reading Glasses,Delivered
+LK0058,2026-04-22,2026-05-01,Net Banking,Prepaid,4,India,Rajasthan,3552,4,Reading Glasses,Delivered
+LK0059,2026-04-11,2026-04-13,Net Banking,Prepaid,1,India,Rajasthan,1910,4,Sunglasses,Returned
+LK0060,2026-03-25,2026-03-30,Net Banking,COD,4,India,Delhi,3563,3,Sunglasses,Delivered
